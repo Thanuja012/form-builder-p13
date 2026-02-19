@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(to right, #74ebd5, #acb6e5);
+  text-align: center;
+}
+
+h1 {
+  margin: 20px 0;
+  color: #333;
+}
+
+.builder {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  background: white;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.2);
+}
+
+.sidebar h2 {
+  margin-bottom: 15px;
+}
+
+/* Draggable Elements */
+.element {
+  padding: 12px;
+  margin: 10px 0;
+  background: #667eea;
+  color: white;
+  border-radius: 12px;
+  cursor: grab;
+}
+
+.element:active {
+  cursor: grabbing;
+}
+
+/* Form Area */
+.form-area {
+  width: 400px;
+  min-height: 400px;
+  background: white;
+  border-radius: 15px;
+  padding: 15px;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.2);
+}
+
+.form-area h2 {
+  color: gray;
+}
+
+/* Dropped Field */
+.field {
+  background: #f7f7ff;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.field input {
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.remove-btn {
+  background: red;
+  border: none;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
